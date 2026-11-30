@@ -1196,6 +1196,7 @@ export default function AuroraHealth() {
           );
         })}
       </nav>
+      <Analytics />
     </div>
   );
 }
